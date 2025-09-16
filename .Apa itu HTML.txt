@@ -1,0 +1,92 @@
+1. Apa itu HTML
+
+HTML = HyperText Markup Language.
+
+Fungsinya: bahasa dasar untuk membuat halaman web (struktur, teks, gambar, link, dll).
+
+HTML itu seperti “kerangka” dari sebuah website.
+
+2. Tag <p> dan Heading (<h1> ... <h6>)
+
+<p> = paragraf, buat menulis teks biasa/deskripsi.
+
+<h1> sampai <h6> = judul, dari besar ke kecil (h1 paling besar, h6 paling kecil).
+
+👉 Contoh penerapan:
+
+Nama kamu ditulis di <h1> biar besar (judul utama).
+
+Deskripsi ditulis di <p> biar jadi teks biasa.
+
+3. Teks Tebal dan Miring
+
+Tebal (bold) = menonjolkan kata penting.
+
+Miring (italic) = penekanan halus atau istilah asing.
+
+Di HTML bisa diatur pakai tag khusus (tidak mengubah arti teks, cuma tampilannya saja).
+
+4. Link <a> dan Gambar <img>
+
+<a> = untuk membuat tautan/klik ke alamat lain.
+
+<img> = untuk menampilkan gambar.
+
+Bisa digabung: gambar dijadikan link. Jadi kalau gambar diklik → menuju ke website lain (contohnya Google).
+
+5. Daftar <ul>, <ol>, <li>
+
+<ul> = unordered list (bullet/daftar tanpa angka).
+
+<ol> = ordered list (daftar dengan nomor).
+
+<li> = list item (isi daftar).
+👉 Dipakai untuk bikin daftar hobi (pakai <ul>) dan langkah harian (pakai <ol>).
+
+6. Tabel <table>, <tr>, <td>, <th>, border, colspan, rowspan
+
+<table> = buat tabel.
+
+<tr> = baris tabel.
+
+<td> = sel (isi tabel).
+
+<th> = judul kolom.
+
+border = garis tabel.
+
+colspan = menggabungkan kolom.
+
+rowspan = menggabungkan baris.
+👉 Bisa dipakai untuk bikin jadwal belajar (Hari, Materi, Status).
+
+7. Form <form>, <input>, checkbox, radio, button
+
+<form> = wadah form.
+
+<input> = tempat isi teks, email, dll.
+
+Checkbox = pilihan bisa lebih dari satu.
+
+Radio = pilihan satu saja dari beberapa opsi.
+
+Button = tombol kirim.
+👉 Bisa dipakai bikin form kontak (nama, email, jenis kelamin, tombol kirim).
+
+8. <div>, <span>, dan Semantic HTML
+
+<div> = wadah besar (block) untuk mengelompokkan elemen.
+
+<span> = wadah kecil (inline), biasanya dipakai di dalam teks.
+
+Semantic HTML = tag dengan arti jelas, misalnya:
+
+<header> = bagian kepala halaman.
+
+<footer> = bagian bawah halaman.
+
+<nav> = navigasi.
+
+<main> = isi utama.
+
+<article>, <section>, dll.
